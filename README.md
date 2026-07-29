@@ -45,10 +45,10 @@ Set SMTP and Kindle delivery settings in the MCP server environment.
 | --- | --- | --- | --- |
 | `SEND_TO_KINDLE_SMTP_HOST` | No | `smtp.gmail.com` | SMTP host. |
 | `SEND_TO_KINDLE_SMTP_PORT` | No | `587` | SMTP port. Use `465` for implicit TLS. |
-| `SEND_TO_KINDLE_SMTP_USERNAME` | Yes | local development default | SMTP username. |
+| `SEND_TO_KINDLE_SMTP_USERNAME` | Yes | none | SMTP username. |
 | `SEND_TO_KINDLE_SMTP_PASSWORD` | Yes | none | SMTP password or Gmail app password. |
-| `SEND_TO_KINDLE_FROM` | Yes | local development default | Sender email address. |
-| `SEND_TO_KINDLE_TO` | Yes | local development default | Kindle delivery email address. |
+| `SEND_TO_KINDLE_FROM` | No | SMTP username | Sender email address. |
+| `SEND_TO_KINDLE_TO` | Yes | none | Kindle delivery email address. |
 | `GOOGLE_SMTP_USERNAME` | No | none | Fallback for `SEND_TO_KINDLE_SMTP_USERNAME`. |
 | `GOOGLE_SMTP_PASS` | No | none | Fallback for `SEND_TO_KINDLE_SMTP_PASSWORD`. |
 
